@@ -1,3 +1,5 @@
+![UOR Containers project banner](assets/readme-banner.webp)
+
 # UOR Containers
 
 **Status: repository scaffold only.** The repository description identifies its intended scope as the UOR Container Specification and Reference Implementation. No specification, implementation, examples or tests are established by the previously empty repository.
